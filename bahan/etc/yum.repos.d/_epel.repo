@@ -1,0 +1,8 @@
+[epel]
+name=IGOS Nusantara 26 - epel
+baseurl=http://r2.igos-nusantara.or.id/26/epel/
+enabled=1
+gpgcheck=0
+countme=1
+metadata_expire=86400
+enabled_metadata=1
