@@ -1,6 +1,6 @@
 [ign]
 name=IGOS Nusantara 26 - ign
-baseurl=http://r2.igos-nusantara.or.id/26/ign/
+baseurl=https://r2.igos-nusantara.or.id/26/ign/
 enabled=1
 gpgcheck=0
 countme=1

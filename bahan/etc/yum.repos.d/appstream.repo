@@ -1,6 +1,6 @@
 [appstream]
 name=IGOS Nusantara 26 - AppStream
-baseurl=http://r2.igos-nusantara.or.id/26/AppStream/
+baseurl=https://r2.igos-nusantara.or.id/26/AppStream/
 enabled=1
 gpgcheck=0
 countme=1

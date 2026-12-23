@@ -1,6 +1,6 @@
 [remi]
 name=IGOS Nusantara 26 - remi
-baseurl=http://r2.igos-nusantara.or.id/26/remi/
+baseurl=https://r2.igos-nusantara.or.id/26/remi/
 enabled=1
 gpgcheck=0
 countme=1

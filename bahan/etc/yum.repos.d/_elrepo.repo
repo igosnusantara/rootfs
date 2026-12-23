@@ -1,6 +1,6 @@
 [elrepo]
 name=IGOS Nusantara 26 - elrepo
-baseurl=http://r2.igos-nusantara.or.id/26/elrepo/
+baseurl=https://r2.igos-nusantara.or.id/26/elrepo/
 enabled=1
 gpgcheck=0
 countme=1
