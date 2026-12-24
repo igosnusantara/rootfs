@@ -56,7 +56,7 @@ PACKAGES=(
   iproute iputils net-tools bind-utils hostname
   # alat sehari-hari
   procps-ng psmisc findutils grep sed gawk diffutils
-  vim-minimal less tar xz gzip tmux fastfetch
+  vim-minimal less ncurses tar xz gzip tmux fastfetch
   bash-completion
   ca-certificates curl-minimal
   shadow-utils passwd sudo
@@ -108,7 +108,7 @@ echo "==> Repository yang dipakai untuk build:"
 sudo dnf5 "${DNF_ARGS[@]}" repolist
 echo "==> Cek paket kunci:"
 sudo dnf5 "${DNF_ARGS[@]}" list --available \
-  microdnf libdnf fastfetch ign-release ign-repos tmux iputils net-tools bind-utils bash-completion || true
+  microdnf libdnf fastfetch ign-release ign-repos tmux iputils net-tools bind-utils bash-completion ncurses || true
 
 # shellcheck disable=SC2046
 sudo dnf5 "${DNF_ARGS[@]}" install $(cat "$PKG_FILE")

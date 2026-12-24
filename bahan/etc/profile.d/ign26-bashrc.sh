@@ -42,6 +42,7 @@ fi
 alias ..='cd ..'
 alias ...='cd ../..'
 alias .3='cd ../../../'
+alias cls='clear'
 
 # g. Daftar berkas
 LS_COLORS="${LS_COLORS:+${LS_COLORS}:}*.sh=01;32:*.rpm=01;35:*.txt=01;36"

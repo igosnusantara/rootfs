@@ -21,6 +21,7 @@ iproute
 iputils
 less
 microdnf
+ncurses
 net-tools
 passwd
 procps-ng
