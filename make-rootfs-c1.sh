@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # make-rootfs-c1.sh - Tahap 1: siapkan konfigurasi + install paket ke rootfs
-# Basis: AlmaLinux 10.3 | Target: ign26-rootfs-rc3.tar.xz (packing di c2)
+# Basis: AlmaLinux 10.3 | Target ditentukan oleh RC (packing di c2)
 # TIDAK download dan TIDAK membaca rootfs rc2. Daftar paket tertanam di bawah,
 # hasil informasi yang sudah diperoleh dari rc2.
 #
@@ -21,7 +21,7 @@ set -euo pipefail
 RC="${RC:-rc3}"
 NAME="ign26-rootfs-${RC}"
 RELEASEVER="${RELEASEVER:-10}"
-WORK="${WORK:-$HOME/work/rootfs-build}"
+WORK="${WORK:-$HOME/work/rootfs-build-${RC}}"
 OUT_DIR="${OUT_DIR:-$PWD}"
 ROOTFS="$WORK/rootfs"
 PKG_FILE="$WORK/packages.txt"
@@ -53,10 +53,11 @@ PACKAGES=(
   # package manager ringan
   microdnf rpm
   # jaringan: ping, nslookup/dig, ip, hostname
-  iproute iputils bind-utils hostname
+  iproute iputils net-tools bind-utils hostname
   # alat sehari-hari
   procps-ng psmisc findutils grep sed gawk diffutils
   vim-minimal less tar xz gzip tmux fastfetch
+  bash-completion
   ca-certificates curl-minimal
   shadow-utils passwd sudo
 )
@@ -107,7 +108,7 @@ echo "==> Repository yang dipakai untuk build:"
 sudo dnf5 "${DNF_ARGS[@]}" repolist
 echo "==> Cek paket kunci:"
 sudo dnf5 "${DNF_ARGS[@]}" list --available \
-  microdnf libdnf fastfetch ign-release ign-repos tmux iputils bind-utils || true
+  microdnf libdnf fastfetch ign-release ign-repos tmux iputils net-tools bind-utils bash-completion || true
 
 # shellcheck disable=SC2046
 sudo dnf5 "${DNF_ARGS[@]}" install $(cat "$PKG_FILE")

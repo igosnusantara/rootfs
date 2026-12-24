@@ -10,7 +10,7 @@ set -euo pipefail
 # ---------------- Konfigurasi (harus sama dengan c1) ----------------
 RC="${RC:-rc3}"
 NAME="ign26-rootfs-${RC}"
-WORK="${WORK:-$HOME/work/rootfs-build}"
+WORK="${WORK:-$HOME/work/rootfs-build-${RC}}"
 OUT_DIR="${OUT_DIR:-$PWD}"
 ROOTFS="$WORK/rootfs"
 STATE_FILE="$WORK/.c1-selesai"
