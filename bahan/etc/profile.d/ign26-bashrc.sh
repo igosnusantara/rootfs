@@ -49,7 +49,7 @@ export LS_COLORS
 
 alias ls='ls --color=auto'
 alias ll='LC_COLLATE=C ls -lahF --group-directories-first --color=auto --time-style=long-iso'
-alias lls='ls -1 --sort=name --color=auto'
+alias lls='LC_COLLATE=C ls -1 --color=auto'
 alias llsize='ll -S'
 alias llt='ll -t'
 
